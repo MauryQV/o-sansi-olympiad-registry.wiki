@@ -2,7 +2,7 @@
 Oh! SanSi fue diseñado para la gestión eficiente, segura y transparente de inscripciones, validación de competencias y seguimiento en las olimpiadas científicas.
 
 ### Visión general del proyecto
-El Sistema de Inscripción a olimpiadas científicas Oh! SanSi es un sistema desarrollado como parte del módulo de Taller de Ingeniería de Software, con el objetivo de mejorar y agilizar el proceso de inscripción de estudiantes en la Olimpiada en Ciencias y Tecnología de la Univeridad Mayor de San Simón.
+El Sistema de Inscripción a olimpiadas científicas Oh! SanSi es desarrollado como parte del módulo de Taller de Ingeniería de Software, con el objetivo de mejorar y agilizar el proceso de inscripción de estudiantes en la Olimpiada en Ciencias y Tecnología de la Univeridad Mayor de San Simón.
 
 Este evento académico promueve el talento de estudiantes de educación regular en áreas como:
 * Matemáticas
