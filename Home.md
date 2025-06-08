@@ -1,13 +1,10 @@
-# **📚Bienvenidos al Wiki de Ohsansi Olympiad Registry!📚**
-Bienvenido/a al repositorio oficial del sistema Ohsansi Olympiad Registry, un sistema diseñado para la gestión eficiente, segura y transparente de inscripciones, validación de competencias y seguimiento académico en olimpiadas del conocimiento.
+## **Bienvenidos al Wiki del Sistema de Inscripción a olimpiadas científicas Oh! SanSi**
+Oh! SanSi fue diseñado para la gestión eficiente, segura y transparente de inscripciones, validación de competencias y seguimiento de inscripción en olimpiadas científicas.
 
-Este Wiki tiene el objetivo de documentar toda la información relevante para el desarrollo, uso y mantenimiento del sistema.
-
-### 🌟 Visión general del proyecto
-Ohsansi Olympiad Registry es un sistema desarrollado como parte del módulo de Taller de Ingeniería de Software, con el objetivo de mejorar y agilizar el proceso de inscripción de estudiantes en la Olimpiada en Ciencias y Tecnología San Simón (Oh! SanSi).
+### Visión general del proyecto
+El Sistema de Inscripción a olimpiadas científicas Oh! SanSi es un sistema desarrollado como parte del módulo de Taller de Ingeniería de Software, con el objetivo de mejorar y agilizar el proceso de inscripción de estudiantes en la Olimpiada en Ciencias y Tecnología de la Univeridad Mayor de San Simón.
 
 Este evento académico promueve el talento de estudiantes de educación regular en áreas como:
-
 * Matemáticas
 * Física
 * Química
